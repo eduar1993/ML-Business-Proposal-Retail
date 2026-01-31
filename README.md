@@ -66,4 +66,3 @@ Construir un modelo que ayude a evaluar **propuestas comerciales antes de negoci
 - KNN funciona pero requiere mejor preprocesamiento y feature engineering  
 - Con datos completos, se puede mostrar flujo completo de ML  
 - Presentación demuestra metodología, pipeline y potencial, aunque no performance final
-
